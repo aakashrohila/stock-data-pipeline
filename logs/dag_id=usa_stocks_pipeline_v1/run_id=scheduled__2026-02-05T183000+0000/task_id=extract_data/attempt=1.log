@@ -1,0 +1,28 @@
+{"timestamp":"2026-02-09T14:05:52.114480Z","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-02-09T14:05:52.148872Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/usa_stocks_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-02-09T14:06:07.430248Z","level":"info","event":"Extracting data...","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:06:07.446957Z","level":"info","event":"Fetching data for date: 2026-02-06","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:06:07.456857Z","level":"info","event":"Fetching BAC...","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:06:08.924357Z","level":"info","event":"✓ Successfully fetched BAC","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:06:08.952438Z","level":"info","event":"Fetching BERZ...","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:06:09.449220Z","level":"info","event":"✓ Successfully fetched BERZ","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:06:09.454350Z","level":"info","event":"Fetching BK...","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:06:10.013799Z","level":"info","event":"✓ Successfully fetched BK","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:06:10.034299Z","level":"info","event":"Fetching CM...","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:06:10.343764Z","level":"info","event":"✓ Successfully fetched CM","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:06:10.358769Z","level":"info","event":"Fetching DB...","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:06:10.699759Z","level":"info","event":"✓ Successfully fetched DB","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:06:10.702857Z","level":"info","event":"Fetching HDB...","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:06:11.010627Z","level":"info","event":"✓ Successfully fetched HDB","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:06:11.026303Z","level":"info","event":"Fetching IBN...","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:06:11.337712Z","level":"info","event":"✓ Successfully fetched IBN","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:06:11.391035Z","level":"info","event":"Fetching NBN...","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:06:11.840097Z","level":"info","event":"✓ Successfully fetched NBN","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:06:11.850642Z","level":"info","event":"Fetching RY...","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:06:12.144825Z","level":"info","event":"✓ Successfully fetched RY","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:06:12.160853Z","level":"info","event":"Fetching SUUN...","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:06:12.483508Z","level":"info","event":"✓ Successfully fetched SUUN","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:06:12.490149Z","level":"info","event":"Environment loaded and DB engine created.","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:06:13.776950Z","level":"info","event":"Data stored in PostgreSQL successfully! (10 rows)","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:06:13.793937Z","level":"info","event":"DEBUG: Connecting to database: stocks","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:06:13.775539Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":230}

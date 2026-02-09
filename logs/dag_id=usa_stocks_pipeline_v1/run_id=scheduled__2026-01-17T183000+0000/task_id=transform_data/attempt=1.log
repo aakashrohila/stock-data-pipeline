@@ -1,0 +1,7 @@
+{"timestamp":"2026-02-09T17:01:18.885854Z","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-02-09T17:01:18.903545Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/usa_stocks_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-02-09T17:01:22.778678Z","level":"info","event":"Transforming data...","logger":"task.stdout"}
+{"timestamp":"2026-02-09T17:01:22.782721Z","level":"info","event":"data_interval_start  2026-01-18","logger":"task.stdout"}
+{"timestamp":"2026-02-09T17:01:22.783342Z","level":"info","event":"data_interval_end  2026-01-19","logger":"task.stdout"}
+{"timestamp":"2026-02-09T17:01:22.892021Z","level":"info","event":"No data for 2026-01-18 - skipping","logger":"task.stdout"}
+{"timestamp":"2026-02-09T17:01:22.893423Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":230}

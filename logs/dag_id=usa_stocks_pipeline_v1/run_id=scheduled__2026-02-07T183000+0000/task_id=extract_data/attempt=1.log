@@ -1,0 +1,38 @@
+{"timestamp":"2026-02-09T14:07:18.192397Z","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-02-09T14:07:18.208932Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/usa_stocks_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-02-09T14:07:23.069129Z","level":"info","event":"Extracting data...","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:07:23.070721Z","level":"info","event":"Fetching data for date: 2026-02-08","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:07:23.072815Z","level":"info","event":"Fetching BAC...","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:07:24.043854Z","level":"error","event":"$BAC: possibly delisted; no price data found  (1d 2026-02-08 -> 2026-02-09)","logger":"yfinance","filename":"history.py","lineno":276}
+{"timestamp":"2026-02-09T14:07:24.098876Z","level":"info","event":"No data for BAC on 2026-02-08 (possibly weekend/holiday)","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:07:24.100605Z","level":"info","event":"Fetching BERZ...","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:07:24.137916Z","level":"error","event":"$BERZ: possibly delisted; no price data found  (1d 2026-02-08 -> 2026-02-09)","logger":"yfinance","filename":"history.py","lineno":276}
+{"timestamp":"2026-02-09T14:07:24.139385Z","level":"info","event":"No data for BERZ on 2026-02-08 (possibly weekend/holiday)","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:07:24.140146Z","level":"info","event":"Fetching BK...","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:07:24.265126Z","level":"error","event":"$BK: possibly delisted; no price data found  (1d 2026-02-08 -> 2026-02-09)","logger":"yfinance","filename":"history.py","lineno":276}
+{"timestamp":"2026-02-09T14:07:24.266860Z","level":"info","event":"No data for BK on 2026-02-08 (possibly weekend/holiday)","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:07:24.267794Z","level":"info","event":"Fetching CM...","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:07:24.382525Z","level":"error","event":"$CM: possibly delisted; no price data found  (1d 2026-02-08 -> 2026-02-09)","logger":"yfinance","filename":"history.py","lineno":276}
+{"timestamp":"2026-02-09T14:07:24.385895Z","level":"info","event":"No data for CM on 2026-02-08 (possibly weekend/holiday)","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:07:24.387955Z","level":"info","event":"Fetching DB...","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:07:24.540132Z","level":"error","event":"$DB: possibly delisted; no price data found  (1d 2026-02-08 -> 2026-02-09)","logger":"yfinance","filename":"history.py","lineno":276}
+{"timestamp":"2026-02-09T14:07:24.554223Z","level":"info","event":"No data for DB on 2026-02-08 (possibly weekend/holiday)","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:07:24.555025Z","level":"info","event":"Fetching HDB...","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:07:24.662667Z","level":"error","event":"$HDB: possibly delisted; no price data found  (1d 2026-02-08 -> 2026-02-09)","logger":"yfinance","filename":"history.py","lineno":276}
+{"timestamp":"2026-02-09T14:07:24.687441Z","level":"info","event":"No data for HDB on 2026-02-08 (possibly weekend/holiday)","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:07:24.701852Z","level":"info","event":"Fetching IBN...","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:07:24.774849Z","level":"error","event":"$IBN: possibly delisted; no price data found  (1d 2026-02-08 -> 2026-02-09)","logger":"yfinance","filename":"history.py","lineno":276}
+{"timestamp":"2026-02-09T14:07:24.776172Z","level":"info","event":"No data for IBN on 2026-02-08 (possibly weekend/holiday)","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:07:24.776937Z","level":"info","event":"Fetching NBN...","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:07:24.909659Z","level":"error","event":"$NBN: possibly delisted; no price data found  (1d 2026-02-08 -> 2026-02-09)","logger":"yfinance","filename":"history.py","lineno":276}
+{"timestamp":"2026-02-09T14:07:24.922116Z","level":"info","event":"No data for NBN on 2026-02-08 (possibly weekend/holiday)","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:07:24.923190Z","level":"info","event":"Fetching RY...","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:07:25.035119Z","level":"error","event":"$RY: possibly delisted; no price data found  (1d 2026-02-08 -> 2026-02-09)","logger":"yfinance","filename":"history.py","lineno":276}
+{"timestamp":"2026-02-09T14:07:25.039351Z","level":"info","event":"No data for RY on 2026-02-08 (possibly weekend/holiday)","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:07:25.040669Z","level":"info","event":"Fetching SUUN...","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:07:25.141740Z","level":"error","event":"$SUUN: possibly delisted; no price data found  (1d 2026-02-08 -> 2026-02-09)","logger":"yfinance","filename":"history.py","lineno":276}
+{"timestamp":"2026-02-09T14:07:25.146298Z","level":"info","event":"No data for SUUN on 2026-02-08 (possibly weekend/holiday)","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:07:25.150113Z","level":"info","event":"Environment loaded and DB engine created.","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:07:25.760309Z","level":"info","event":"Data stored in PostgreSQL successfully! (0 rows)","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:07:25.768376Z","level":"info","event":"DEBUG: Connecting to database: stocks","logger":"task.stdout"}
+{"timestamp":"2026-02-09T14:07:25.756559Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":230}

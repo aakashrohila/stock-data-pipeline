@@ -1,0 +1,7 @@
+{"timestamp":"2026-02-09T11:06:08.515136Z","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-02-09T11:06:08.545238Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/usa_stocks_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-02-09T11:06:13.408275Z","level":"info","event":"Transforming data...","logger":"task.stdout"}
+{"timestamp":"2026-02-09T11:06:13.413100Z","level":"info","event":"data_interval_start  2026-01-30","logger":"task.stdout"}
+{"timestamp":"2026-02-09T11:06:13.434696Z","level":"info","event":"data_interval_end  2026-01-31","logger":"task.stdout"}
+{"timestamp":"2026-02-09T11:06:14.253746Z","level":"info","event":"Data transformed and stored in PostgreSQL successfully!","logger":"task.stdout"}
+{"timestamp":"2026-02-09T11:06:14.316546Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":230}

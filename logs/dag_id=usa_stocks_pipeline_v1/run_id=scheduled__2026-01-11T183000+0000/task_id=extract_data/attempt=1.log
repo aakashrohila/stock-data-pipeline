@@ -1,0 +1,59 @@
+{"timestamp":"2026-02-09T16:57:29.147098Z","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-02-09T16:57:29.153559Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/usa_stocks_dag.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-02-09T16:57:34.043567Z","level":"info","event":"Extracting data...","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:34.044730Z","level":"info","event":"Fetching data for date: 2026-01-12","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:34.048491Z","level":"info","event":"Fetching BAC...","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:34.050016Z","level":"info","event":"date_interval_start 2026-01-12","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:34.050814Z","level":"info","event":"date_interval_end 2026-01-13","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:34.967753Z","level":"info","event":"✓ Successfully fetched BAC","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:35.017869Z","level":"info","event":"Fetching BERZ...","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:35.018457Z","level":"info","event":"date_interval_start 2026-01-12","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:35.019538Z","level":"info","event":"date_interval_end 2026-01-13","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:35.133145Z","level":"info","event":"✓ Successfully fetched BERZ","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:35.134318Z","level":"info","event":"Fetching BK...","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:35.135377Z","level":"info","event":"date_interval_start 2026-01-12","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:35.136393Z","level":"info","event":"date_interval_end 2026-01-13","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:35.337777Z","level":"info","event":"✓ Successfully fetched BK","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:35.338772Z","level":"info","event":"Fetching CM...","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:35.339404Z","level":"info","event":"date_interval_start 2026-01-12","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:35.340171Z","level":"info","event":"date_interval_end 2026-01-13","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:35.509096Z","level":"info","event":"✓ Successfully fetched CM","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:35.509807Z","level":"info","event":"Fetching DB...","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:35.510486Z","level":"info","event":"date_interval_start 2026-01-12","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:35.511030Z","level":"info","event":"date_interval_end 2026-01-13","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:35.691050Z","level":"info","event":"✓ Successfully fetched DB","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:35.691934Z","level":"info","event":"Fetching HDB...","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:35.692899Z","level":"info","event":"date_interval_start 2026-01-12","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:35.693759Z","level":"info","event":"date_interval_end 2026-01-13","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:35.856989Z","level":"info","event":"✓ Successfully fetched HDB","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:35.857782Z","level":"info","event":"Fetching IBN...","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:35.875616Z","level":"info","event":"date_interval_start 2026-01-12","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:35.876282Z","level":"info","event":"date_interval_end 2026-01-13","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:36.012859Z","level":"info","event":"✓ Successfully fetched IBN","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:36.017930Z","level":"info","event":"Fetching NBN...","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:36.022918Z","level":"info","event":"date_interval_start 2026-01-12","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:36.027457Z","level":"info","event":"date_interval_end 2026-01-13","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:36.211638Z","level":"info","event":"✓ Successfully fetched NBN","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:36.212361Z","level":"info","event":"Fetching RY...","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:36.213301Z","level":"info","event":"date_interval_start 2026-01-12","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:36.217969Z","level":"info","event":"date_interval_end 2026-01-13","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:36.490475Z","level":"info","event":"✓ Successfully fetched RY","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:36.493334Z","level":"info","event":"Fetching SUUN...","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:36.513595Z","level":"info","event":"date_interval_start 2026-01-12","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:36.517755Z","level":"info","event":"date_interval_end 2026-01-13","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:36.751671Z","level":"info","event":"✓ Successfully fetched SUUN","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:36.783404Z","level":"info","event":"Environment loaded and DB engine created.","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:36.941220Z","level":"info","event":"  symbol  trade_date        open        high         low       close    volume","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:36.948790Z","level":"info","event":"0    BAC  2026-01-12   55.290001   55.450001   54.730000   55.189999  45860600","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:36.981582Z","level":"info","event":"1   BERZ  2026-01-12    2.690000    2.690000    2.550000    2.590000   1054300","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:36.985791Z","level":"info","event":"2     BK  2026-01-12  118.524991  120.167708  117.977414  120.127892   3794100","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:36.987103Z","level":"info","event":"3     CM  2026-01-12   90.529999   91.589996   90.290001   91.430000   1515400","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:36.988452Z","level":"info","event":"4     DB  2026-01-12   39.139999   39.509998   39.080002   39.389999   2116300","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:36.990241Z","level":"info","event":"5    HDB  2026-01-12   33.060001   33.590000   32.959999   33.520000   3690800","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:36.991217Z","level":"info","event":"6    IBN  2026-01-12   31.030001   31.260000   30.879999   31.200001   6270900","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:36.992717Z","level":"info","event":"7    NBN  2026-01-12  107.050003  109.309998  105.209999  108.400002    132500","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:36.994158Z","level":"info","event":"8     RY  2026-01-12  168.809998  169.690002  168.300003  169.649994   2863700","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:36.996041Z","level":"info","event":"9   SUUN  2026-01-12    1.560000    1.630000    1.480000    1.590000   1767900","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:36.997195Z","level":"info","event":"Data stored in PostgreSQL successfully! (10 rows)","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:36.998261Z","level":"info","event":"DEBUG: Connecting to database: stocks","logger":"task.stdout"}
+{"timestamp":"2026-02-09T16:57:36.962370Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":230}
